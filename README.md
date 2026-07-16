@@ -10,3 +10,5 @@ causing double-bookings and long waits.
 customers book/cancel slots · no double-booking guaranteed.
 
 Built with Node.js, Express, PostgreSQL.
+
+Work in progress — building in public as part of my backend learning journey.
